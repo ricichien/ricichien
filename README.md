@@ -1,5 +1,3 @@
-![image](https://github.com/ricichien/ricichien/assets/85197053/0e942851-a7cd-4158-adb5-b842d8f32061)
-
 ---
 
 ## Riciere Marcone
